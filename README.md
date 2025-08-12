@@ -1,2 +1,2 @@
-# nvme_export
-export nvme over tcp
+#### nvme_export
+helper script to export nvme over tcp
